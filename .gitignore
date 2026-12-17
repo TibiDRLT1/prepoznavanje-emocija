@@ -1,0 +1,12 @@
+.venv/
+.idea/
+__pycache__/
+.ipynb_checkpoints/
+
+DEAM/
+*.wav
+*.mp3
+
+
+.claude/
+.mcp.json
